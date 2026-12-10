@@ -8,6 +8,7 @@ My personal website, live at [backflip.to](https://backflip.to). It has my proje
 | ------------ | --------------------------------------------------------------------------- |
 | `/`          | Home page with links to everything else                                     |
 | `/fitpad`    | FitPad, a simple tool for tracking workouts                                 |
+| `/comictracker` | ComicTracker, a web app for cataloging a comic book collection |
 | `/minecraft` | Plugins and software I wrote for the MCMagic / Palace Network Minecraft server |
 | `/time`      | An exact clock that compares your device's time to the server's, with time zones and DST dates |
 | `/about`     | About me                                                                    |

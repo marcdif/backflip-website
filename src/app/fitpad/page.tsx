@@ -15,31 +15,31 @@ const FEATURE_GROUPS = [
   {
     title: "Workouts",
     items: [
-      "Start a workout right away, or plan one in advance and start it later.",
-      "A timer runs while a workout is in progress. Finished workouts can be reopened to add more.",
-      "Sets are written as count × reps (3 × 10), with an optional multiplier for exercises done on each side, and a notes field for things like weights or lap splits.",
-      "When I add an exercise, the sets and reps from the last time I did it are already filled in.",
-      "A finished workout can be copied into a new plan.",
-      "Past workouts show up as a list or on a calendar, and start and end times can be edited afterwards.",
+      "Start a workout now, or plan one for later.",
+      "A timer runs during each workout, and finished ones can be reopened.",
+      "Sets as count x reps, with a per-side multiplier and notes.",
+      "New exercises are pre-filled with last time's sets and reps.",
+      "Copy a finished workout into a new plan.",
+      "Browse past workouts as a list or calendar, with editable times.",
     ],
   },
   {
     title: "Exercises",
     items: [
-      "Each exercise has a category: strength, cardio, flexibility, balance, or swim.",
-      "Exercises can have tags and a description, and the list can be filtered by tag and sorted.",
-      "The app remembers my filters, sort order, and which calendar month I was on when I switch pages.",
-      "During a workout, every exercise has an \"Add to Workout\" button.",
+      "Categories: strength, cardio, flexibility, balance, and swim.",
+      "Tags and descriptions, with filtering and sorting.",
+      "Filters, sort order, and calendar month are remembered between pages.",
+      "One-tap \"Add to Workout\" during a workout.",
     ],
   },
   {
     title: "The app",
     items: [
-      "It can be added to a phone's home screen, and zooming is turned off so it behaves more like a regular app.",
-      "If a workout is in progress, opening the app goes right to it.",
-      "Light and dark themes, or it can follow the phone's setting.",
-      "If a request to the server fails, it tries again a few times, waiting a little longer each time.",
-      "Everyone logs in to their own account and only sees their own exercises and workouts.",
+      "Installable on a phone's home screen.",
+      "Opens straight to a workout in progress.",
+      "Light, dark, or system theme.",
+      "Failed requests retry with backoff.",
+      "Private accounts: each user sees only their own data.",
     ],
   },
 ];
@@ -47,17 +47,17 @@ const FEATURE_GROUPS = [
 const STACK = [
   {
     title: "Frontend",
-    body: "Written in Vue 3 and TypeScript and built with Vite. It's served by NGINX, which is set up to never cache the main page. Without that, iPhones with the app on their home screen could get stuck on an old version.",
+    body: "Vue 3 and TypeScript, built with Vite and served by NGINX. The main page is never cached, so home-screen installs don't get stuck on old versions.",
     tags: ["Vue 3", "TypeScript", "Vite", "NGINX"],
   },
   {
     title: "Backend",
-    body: "An Express 5 API written in TypeScript, with data stored in MongoDB using Mongoose and Typegoose. Requests are checked with Zod before they're handled, logins use JWTs, and passwords are hashed with bcrypt. The API is documented with Swagger.",
+    body: "An Express 5 and TypeScript API on MongoDB with Mongoose and Typegoose. Zod validation, JWT logins, bcrypt passwords, and Swagger docs.",
     tags: ["Node.js", "Express", "MongoDB", "Zod", "JWT"],
   },
   {
     title: "Deployment",
-    body: "The frontend and backend each run in their own Docker container, and the backend runs as a non-root user. A build script tags each image with the date and commit, then pushes it to my own registry.",
+    body: "Separate Docker containers for the frontend and backend, with the backend running as non-root. Images are tagged by date and commit.",
     tags: ["Docker"],
   },
 ];

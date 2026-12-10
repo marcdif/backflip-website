@@ -10,6 +10,7 @@ const NAV_ITEMS = [
   // { href: "/hytale", label: "Hytale", icon: CubeIcon },
   { href: "/minecraft", label: "Minecraft", icon: PickaxeIcon },
   { href: "/fitpad", label: "FitPad", icon: DumbbellIcon },
+  { href: "/comictracker", label: "ComicTracker", icon: BookIcon },
   { href: "/time", label: "Time", icon: ClockIcon },
   { href: "/about", label: "About", icon: UserIcon },
 ];
@@ -192,6 +193,15 @@ function DumbbellIcon({ className }: IconProps) {
   );
 }
 
+function BookIcon({ className }: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" className={className} fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+      <path d="M12 6.5C10 5 7 4.5 3.5 5v13c3.5-.5 6.5 0 8.5 1.5 2-1.5 5-2 8.5-1.5V5C17 4.5 14 5 12 6.5z" />
+      <path d="M12 6.5v13" />
+    </svg>
+  );
+}
+
 // eslint-disable-next-line @typescript-eslint/no-unused-vars -- used by the hidden Hytale nav item
 function CubeIcon({ className }: IconProps) {
   return (
@@ -203,12 +213,11 @@ function CubeIcon({ className }: IconProps) {
   );
 }
 
+// Pixel-art pickaxe, traced from the 14x14 grid of thecraftchop.com/files/images/minecraftaxe.svg.
 function PickaxeIcon({ className }: IconProps) {
   return (
-    <svg viewBox="0 0 24 24" className={className} fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-      <path d="M4.5 9.5C8 4.5 15 3 20 5.5c-4 .2-7.5 1.7-10 4" />
-      <path d="M13 11 4 20" />
-      <path d="M11.5 7.5 16.5 12.5" />
+    <svg viewBox="-1 -1 16 16" className={className} fill="currentColor">
+      <path d="M5 1h5v1H5zM9 2h2v1H9zM10 3h2v1h-2zM11 4h2v1h-2zM12 5h1v4h-1zM11 1h1v1h-1zM12 2h1v1h-1zM9 4h1v1H9zM8 5h1v1H8zM7 6h1v1H7zM6 7h1v1H6zM5 8h1v1H5zM4 9h1v1H4zM3 10h1v1H3zM2 11h1v1H2zM1 12h1v1H1zM0 13h1v1H0zM5 0h5v1H5zM4 1h1v1H4zM10 1h1v1h-1zM12 1h1v1h-1zM5 2h4v1H5zM11 2h1v1h-1zM9 3h1v1H9zM12 3h1v1h-1zM8 4h1v1H8zM10 4h1v1h-1zM13 4h1v5h-1zM7 5h1v1H7zM9 5h1v1H9zM11 5h1v4h-1zM6 6h1v1H6zM8 6h1v1H8zM5 7h1v1H5zM7 7h1v1H7zM4 8h1v1H4zM6 8h1v1H6zM3 9h1v1H3zM5 9h1v1H5zM12 9h1v1h-1zM2 10h1v1H2zM4 10h1v1H4zM1 11h1v1H1zM3 11h1v1H3zM0 12h1v1H0zM2 12h1v1H2zM1 13h1v1H1z" />
     </svg>
   );
 }

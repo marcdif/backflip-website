@@ -25,6 +25,13 @@ const PROJECTS: Highlight[] = [
     cta: "See FitPad",
     items: ["Vue 3", "Express", "MongoDB", "PWA"],
   },
+  {
+    title: "ComicTracker",
+    body: "A web app for cataloging a comic book collection: every issue, how many copies, and which box they're in.",
+    href: "/comictracker",
+    cta: "See ComicTracker",
+    items: ["TypeScript", "Express", "MySQL", "Docker"],
+  },
 ];
 
 const TOOLS: Highlight[] = [
