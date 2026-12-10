@@ -73,6 +73,54 @@ export const PALACE_PLUGINS: Plugin[] = [
     links: [{ label: "Source", href: `${PALACE_GITHUB}/ParkManager` }],
   },
   {
+    id: "ridemanager",
+    name: "RideManager",
+    kind: "Spigot Plugin",
+    tagline: "Custom ride system aimed at replacing the use of minecarts on tracks.",
+    description: [
+      <>
+        The theme park servers needed working rides, and minecarts controlled by{" "}
+        <a
+          href="https://www.spigotmc.org/resources/traincarts.39592/"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="link"
+        >
+          TrainCarts
+        </a>{" "}
+        could only do so much. RideManager was a first attempt to replace minecarts with vehicles made from armor
+        stands moving smoothly along a pre-set path.
+      </>,
+      "The plugin started out with simple rides that couldn't be created with minecarts - flat rides, like carousels and teacups. This later expanded to moving vehicles along custom paths set by waypoints, first being used on Tower of Terror. Sensors along the path could trigger Show sequences, change the vehicle's speed, or send messages to riders.",
+    ],
+    features: [
+      "File-based ride paths",
+      "Flat rides: teacups, carousel, and aerial carousel (Astro Orbiter, Dumbo)",
+      "In-game ride builder",
+      "Custom vehicle models with seat mapping",
+    ],
+    tags: ["Java"],
+    links: [{ label: "Source", href: `${PALACE_GITHUB}/RideManager` }],
+  },
+  {
+    id: "pictify",
+    name: "Pictify",
+    kind: "Spigot Plugin",
+    tagline: "Custom images displayed on in-game maps.",
+    description: [
+      "Maps in Minecraft are traditionally used for viewing the terrain of the world around you, but plugins are able to override the default map renderer with a custom one. This was particularly useful to the network's build team who jumped at the idea of putting pictures on maps.",
+      "Initially, another plugin was used for this before Pictify was written. The biggest challenge with the original plugin was the need to provide a URL to the image hosted on a site like imgur.com. With the amount of images the build team was using, this became a big challenge.",
+      "Pictify was supported by an internal website that the build team could upload images to. Each image got its own ID, and then they just needed to run /pictify give [ID]. Pictify then retrieved that image from the backend, scaled it to fit a 128x128 map, converted it to Minecraft's map color palette, and cached the result on disk so later restarts didn't have to download it again.",
+    ],
+    features: [
+      "Images stored on internal website",
+      "Automatic scaling and color conversion",
+      "Local image cache",
+    ],
+    tags: ["Java", "Minecraft"],
+    links: [{ label: "Source", href: `${PALACE_GITHUB}/Pictify` }],
+  },
+  {
     id: "titan",
     name: "Titan",
     kind: "Standalone",

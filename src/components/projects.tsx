@@ -13,8 +13,8 @@ export type Project = {
   kind?: string;
   /** One-line summary shown under the name. */
   tagline: string;
-  /** Longer description; each string is its own paragraph. */
-  description: string[];
+  /** Longer description; each entry is its own paragraph (plain text, or JSX for inline links). */
+  description: React.ReactNode[];
   /** Optional bullet list of features. Leave empty to hide. */
   features?: string[];
   /** Optional short tags shown as pills (e.g. "Java", "API"). */

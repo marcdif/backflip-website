@@ -6,10 +6,10 @@ import { useEffect, useState } from "react";
 
 const NAV_ITEMS = [
   { href: "/", label: "Home", icon: HomeIcon },
-  { href: "/fitpad", label: "FitPad", icon: DumbbellIcon },
   // Hidden for now; see src/app/_hytale/page.tsx.
   // { href: "/hytale", label: "Hytale", icon: CubeIcon },
   { href: "/minecraft", label: "Minecraft", icon: PickaxeIcon },
+  { href: "/fitpad", label: "FitPad", icon: DumbbellIcon },
   { href: "/time", label: "Time", icon: ClockIcon },
   { href: "/about", label: "About", icon: UserIcon },
 ];
