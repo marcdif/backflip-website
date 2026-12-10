@@ -1,0 +1,13 @@
+.git
+.next
+node_modules
+npm-debug.log*
+*.tsbuildinfo
+next-env.d.ts
+Dockerfile
+.dockerignore
+build.sh
+*.swp
+.env*
+README.md
+AGENTS.md
