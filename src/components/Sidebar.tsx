@@ -12,6 +12,7 @@ const NAV_ITEMS = [
   { href: "/fitpad", label: "FitPad", icon: DumbbellIcon },
   { href: "/comictracker", label: "ComicTracker", icon: BookIcon },
   { href: "/time", label: "Time", icon: ClockIcon },
+  { href: "/datatransfer", label: "Data Transfer", icon: TransferIcon },
   { href: "/about", label: "About", icon: UserIcon },
 ];
 
@@ -227,6 +228,15 @@ function ClockIcon({ className }: IconProps) {
     <svg viewBox="0 0 24 24" className={className} fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
       <circle cx="12" cy="12" r="9" />
       <path d="M12 7v5l3 2" />
+    </svg>
+  );
+}
+
+function TransferIcon({ className }: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" className={className} fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+      <path d="M7 20V4M3 8l4-4 4 4" />
+      <path d="M17 4v16M13 16l4 4 4-4" />
     </svg>
   );
 }

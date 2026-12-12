@@ -41,6 +41,12 @@ const TOOLS: Highlight[] = [
     href: "/time",
     cta: "Really",
   },
+  {
+    title: "Data Transfer",
+    body: "Calculate data transfer times (very handy).",
+    href: "/datatransfer",
+    cta: "Do the math",
+  },
 ];
 
 export default function Home() {

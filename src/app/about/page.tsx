@@ -6,12 +6,6 @@ export const metadata: Metadata = {
   title: "About",
 };
 
-const FACTS = [
-  { label: "Real name", value: "Marc" },
-  { label: "Goes by", value: "Backflip / Flip" },
-  { label: "Home on the web", value: "backflip.to" },
-];
-
 export default function AboutPage() {
   return (
     <>
@@ -40,14 +34,6 @@ export default function AboutPage() {
               className="size-full rounded-xl [image-rendering:pixelated]"
             />
           </div>
-          <dl className="mt-6 space-y-4 text-sm">
-            {FACTS.map((f) => (
-              <div key={f.label}>
-                <dt className="text-xs tracking-wider text-slate-400 uppercase">{f.label}</dt>
-                <dd className="mt-0.5 font-medium text-teal-100">{f.value}</dd>
-              </div>
-            ))}
-          </dl>
         </aside>
       </div>
     </>
